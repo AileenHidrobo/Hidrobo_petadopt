@@ -1,0 +1,97 @@
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-dark text-white">
+
+            <h3>
+                🐾 Solicitud de Adopción
+            </h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Nombre completo
+                </label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="nombre">
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Cédula
+                </label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="cedula">
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Teléfono
+                </label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="telefono">
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Mascota
+                </label>
+
+                <select
+                    class="form-select"
+                    [(ngModel)]="mascota">
+
+                    <option value="">
+                        Seleccione
+                    </option>
+
+                    <option>
+                        Bobby
+                    </option>
+
+                    <option>
+                        Luna
+                    </option>
+
+                    <option>
+                        Max
+                    </option>
+
+                    <option>
+                        Nala
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button 
+                 class="btn btn-dark"
+                 (click)="continuar()">
+                Continuar
+            </button>
+        </div>
+
+    </div>
+
+</div>

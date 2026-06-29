@@ -1,0 +1,73 @@
+<div class="container mt-5">
+
+  <div class="invoice-card" id="factura">
+
+    <div class="invoice-header">
+      <div>
+        <h2>🐾 HIDROBO PETADOPT</h2>
+        <p>Sistema de adopción responsable</p>
+      </div>
+
+      <div class="invoice-badge">
+        APROBADO
+      </div>
+    </div>
+
+    <hr>
+
+    <h4 class="invoice-title">
+      CERTIFICADO / FACTURA DE ADOPCIÓN
+    </h4>
+
+    <div class="invoice-info">
+      <p><strong>Número:</strong> ADP-2026-001</p>
+      <p><strong>Fecha:</strong> {{fecha}}</p>
+    </div>
+
+    <div class="invoice-section">
+      <h5>Datos del adoptante</h5>
+      <p><strong>Nombre:</strong> {{servicio.datos.nombre}}</p>
+      <p><strong>Cédula:</strong> {{servicio.datos.cedula}}</p>
+      <p><strong>Teléfono:</strong> {{servicio.datos.telefono}}</p>
+    </div>
+
+    <div class="invoice-section">
+      <h5>Detalle de adopción</h5>
+
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>Mascota</th>
+            <th>Concepto</th>
+            <th>Valor</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>{{servicio.datos.mascota}}</td>
+            <td>Proceso de adopción responsable</td>
+            <td>$0.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="invoice-footer">
+      <p>
+        Este documento certifica que el adoptante ha completado el proceso de adopción responsable.
+      </p>
+
+      <p class="firma">
+        _______________________________<br>
+        Firma autorizada - Hidrobo PetAdopt
+      </p>
+    </div>
+
+  </div>
+
+  <button class="btn btn-dark mt-3" (click)="generarPDF()">
+    Descargar PDF
+  </button>
+
+</div>
